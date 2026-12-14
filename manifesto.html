@@ -15,15 +15,15 @@
           name="keywords">
     <meta content="Roman Pobotin" name="author">
     <meta content="summary" name="twitter:card"/>
-    <meta content="Roman Pobotin - QA Automation & SDET" name="twitter:title"/>
+    <meta content="QA Automation Manifesto — Roman Pobotin" name="twitter:title"/>
     <meta content="Discover the QA Automation (SDET) Manifesto by Roman Pobotin — a guide to effective software quality practices and test automation strategy."
           name="twitter:description"/>
     <meta content="https://goraved.github.io/assets/images/avatar.jpg" name="twitter:image"/>
-    <title>QA Automation Manifesto by Roman Pobotin | Best Practices for SDETs</title>
+    <title>QA Automation Manifesto — Roman Pobotin</title>
     <meta content="Discover the QA Automation (SDET) Manifesto by Roman Pobotin — a guide to effective software quality practices and test automation strategy."
           name="description">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="./assets/css/styles.css" rel="stylesheet">
     <link href="./assets/css/manifesto.css" rel="stylesheet">
     <link href="./assets/favicon.ico" rel="icon" type="image/x-icon">
@@ -35,7 +35,7 @@
         <a class="site-header__brand" href="index.html">Roman Pobotin</a>
         <nav aria-label="Main navigation">
             <ul class="site-nav__list">
-                <li><a class="site-nav__link" href="index.html">Home</a></li>
+                <li><a class="site-nav__link" href="index.html#principles">← На головну</a></li>
             </ul>
         </nav>
     </div>
@@ -45,16 +45,33 @@
 <div class="page-content">
     <div class="manifesto-container container">
         <!-- Manifesto Header -->
-        <div class="manifesto-header">
+        <header class="manifesto-header">
             <h1 class="manifesto-title">Маніфест QA Automation (SDET)</h1>
             <p class="manifesto-subtitle">як рушій безперервного підвищення якості</p>
-            <a class="download-btn" href="./files/manifesto.pdf" rel="noopener noreferrer"
-               target="_blank">
-                <i class="fas fa-file-pdf"></i> Завантажити PDF
+            <a class="btn" href="./files/manifesto.pdf" rel="noopener noreferrer" target="_blank">
+                <i aria-hidden="true" class="fas fa-file-pdf"></i> Завантажити PDF
             </a>
-        </div>
+        </header>
 
-        <div class="manifesto-divider"></div>
+        <nav aria-label="Зміст" class="manifesto-toc">
+            <p class="manifesto-toc__title">Зміст</p>
+            <ol>
+                <li><a href="#vstup">Вступ</a></li>
+                <li><a href="#osnovni-principy">Основні принципи</a></li>
+                <li><a href="#s03">BDD: Правильне використання або взагалі не використання</a></li>
+                <li><a href="#s04">Test Cases as Code</a></li>
+                <li><a href="#s05">Культура співпраці</a></li>
+                <li><a href="#s06">Утопічна ідея: «QA, що виконав місію, може йти далі»</a></li>
+                <li><a href="#s07">Team Vision: shift-left та глибша інтеграція</a></li>
+                <li><a href="#s08">Приклади з реальних ситуацій (без коду)</a></li>
+                <li><a href="#s09">Додаткові ідеї з ISTQB Advanced Level Test Automation Engineer (TAE)</a></li>
+                <li><a href="#s10">Ідеї з ISTQB® Certified Tester Advanced Level Test Manager (v3.0)</a></li>
+                <li><a href="#s11">Test Automation Manifesto (2003, Smith &amp; Meszaros)</a></li>
+                <li><a href="#s12">Додаткові ідеї з "xUnit Test Patterns" (G. Meszaros)</a></li>
+                <li><a href="#s13">Корисні ресурси</a></li>
+                <li><a href="#s14">Висновок</a></li>
+            </ol>
+        </nav>
 
         <!-- Manifesto Content -->
         <div class="manifesto-section">
@@ -104,7 +121,6 @@
                     має бути автоматизовано.
                 </li>
             </ol>
-            <img alt="" class="manifesto-img" src="./assets/images/1.1.png">
 
             <h3 class="subsection-title">SDET: перетин QA, Development, DevOps</h3>
             <ul class="manifesto-list">
@@ -134,7 +150,6 @@
                     </ul>
                 </li>
             </ul>
-            <img alt="" class="manifesto-img" src="./assets/images/sdet.png">
 
             <h3 class="subsection-title">Програмування як обов'язкова складова</h3>
             <ol class="manifesto-list">
@@ -154,7 +169,6 @@
                     підтримує форму та дозволяє швидко писати якісний код навіть у стресових ситуаціях.
                 </li>
             </ol>
-            <img alt="" class="manifesto-img" src="./assets/images/1.3.png">
 
             <h3 class="subsection-title">T-Shape, TestOps та аналітика</h3>
             <ol class="manifesto-list">
@@ -175,11 +189,10 @@
                     та впровадження корисних змін.
                 </li>
             </ol>
-            <img alt="" class="manifesto-img" src="./assets/images/1.4.png">
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">BDD: Правильне використання або взагалі не використання</h2>
+            <h2 class="section-title" id="s03">BDD: Правильне використання або взагалі не використання</h2>
             <h3 class="subsection-title">Загальна ідея BDD</h3>
             <p class="manifesto-text">
                 BDD (<em>Behavior-Driven Development</em>) — це методологія, що спирається на тісну комунікацію між
@@ -217,11 +230,10 @@
                     цикл співпраці, краще обійтися більш простим форматом тестів.
                 </li>
             </ul>
-            <img alt="" class="manifesto-img" src="./assets/images/correctbdd.png">
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Test Cases as Code</h2>
+            <h2 class="section-title" id="s04">Test Cases as Code</h2>
             <ul class="manifesto-list">
                 <li>Тест-кейси мають бути <em>інтегровані</em> в код, щоб уникнути дублювання інформації і
                     «синхронізації» між
@@ -232,11 +244,10 @@
                     прозорості.
                 </li>
             </ul>
-            <img alt="" class="manifesto-img" src="./assets/images/test_as_code.png">
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Культура співпраці</h2>
+            <h2 class="section-title" id="s05">Культура співпраці</h2>
             <ol class="manifesto-list">
                 <li>
                     <strong>QA як частина команди розробки</strong>
@@ -259,11 +270,10 @@
                     </ul>
                 </li>
             </ol>
-            <img alt="" class="manifesto-img" src="./assets/images/culture.png">
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Утопічна ідея: «QA, що виконав місію, може йти далі»</h2>
+            <h2 class="section-title" id="s06">Утопічна ідея: «QA, що виконав місію, може йти далі»</h2>
             <ol class="manifesto-list">
                 <li>
                     <strong>Навчити команду «жити без QA»</strong><br/>
@@ -281,11 +291,10 @@
                     чи побудувати нову систему моніторингу.
                 </li>
             </ol>
-            <img alt="" class="manifesto-img" src="./assets/images/ideal.png">
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Team Vision: shift-left та глибша інтеграція</h2>
+            <h2 class="section-title" id="s07">Team Vision: shift-left та глибша інтеграція</h2>
             <ol class="manifesto-list">
                 <li>
                     <strong>Engineer First, Not Just Testers</strong><br/>
@@ -314,11 +323,10 @@
                     право та можливість її вирішувати.
                 </li>
             </ol>
-            <img alt="" class="manifesto-img" src="./assets/images/team_vision.png">
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Приклади з реальних ситуацій (без коду)</h2>
+            <h2 class="section-title" id="s08">Приклади з реальних ситуацій (без коду)</h2>
             <h3 class="subsection-title">1. Оптимізація регресійних тестів</h3>
             <p class="manifesto-text">
                 <strong>Ситуація:</strong> Тривалий регрес призводить до затримки релізів.<br/>
@@ -348,9 +356,7 @@
             </p>
         </div>
 
-        <div class="manifesto-divider"></div>
-
-        <div class="manifesto-section">
+        <div class="manifesto-section manifesto-part">
             <p class="manifesto-aside">
                 Далі наведено додаткові приклади, методології та посилання на літературу,
                 які можуть бути корисними для поглибленого розуміння принципів QA Automation і SDET.
@@ -358,7 +364,7 @@
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Додаткові ідеї з ISTQB Advanced Level Test Automation Engineer (TAE)</h2>
+            <h2 class="section-title" id="s09">Додаткові ідеї з ISTQB Advanced Level Test Automation Engineer (TAE)</h2>
             <p class="manifesto-text">
                 Нижче викладено кілька ключових моментів із
                 <a href="https://astqb.org/assets/documents/Advanced-Test-Automation-Engineer-Syllabus-GA-2016.pdf">ISTQB
@@ -415,7 +421,7 @@
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Ідеї з ISTQB® Certified Tester Advanced Level Test Manager (v3.0)</h2>
+            <h2 class="section-title" id="s10">Ідеї з ISTQB® Certified Tester Advanced Level Test Manager (v3.0)</h2>
             <p class="manifesto-text">
                 Нижче викладено тези з
                 <a href="https://swisstestingboard.org/wp-content/uploads/2024/05/ISTQB_CTAL-TM_Syllabus_v3.0.pdf">ISTQB
@@ -540,7 +546,7 @@
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Test Automation Manifesto (2003, Smith &amp; Meszaros)</h2>
+            <h2 class="section-title" id="s11">Test Automation Manifesto (2003, Smith &amp; Meszaros)</h2>
             <p class="manifesto-text">
                 <em>Шон Сміт та Жерар Месзарош</em> представили «Маніфест автоматизації тестування»
                 на конференції XP/Agile Universe у 2003 році. Основні принципи:
@@ -580,7 +586,7 @@
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Додаткові ідеї з "xUnit Test Patterns" (G. Meszaros)</h2>
+            <h2 class="section-title" id="s12">Додаткові ідеї з "xUnit Test Patterns" (G. Meszaros)</h2>
             <h3 class="subsection-title">Chapter 3: Goals of Test Automation</h3>
             <ul class="manifesto-list">
                 <li><strong>Швидкий зворотний зв'язок (Fast Feedback):</strong> Тести мають виконуватися швидко, даючи
@@ -674,7 +680,7 @@
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Корисні ресурси</h2>
+            <h2 class="section-title" id="s13">Корисні ресурси</h2>
             <h3 class="subsection-title">Книжки</h3>
             <ul class="manifesto-list">
                 <li>
@@ -708,7 +714,7 @@
         </div>
 
         <div class="manifesto-section">
-            <h2 class="section-title">Висновок</h2>
+            <h2 class="section-title" id="s14">Висновок</h2>
             <p class="manifesto-text">
                 <strong>QA Automation (SDET)</strong> — це не «людина з чеклістом» чи «клікер», а рушійна сила
                 безперервного поліпшення якості. Цей фахівець:
@@ -733,7 +739,7 @@
 <!-- Footer -->
 <footer class="footer">
     <div class="container">
-        <p class="footer__text">Goraved © <span id="current-year"></span> | QA Automation Engineer</p>
+        <p class="footer__text">Roman Pobotin © <span id="current-year"></span></p>
     </div>
 </footer>
 
@@ -747,7 +753,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Roman Pobotin",
-        "jobTitle": "QA Automation Engineer & SDET",
+        "jobTitle": "QA Automation Lead",
         "url": "https://goraved.github.io",
         "sameAs": [
             "https://github.com/Goraved",
@@ -764,7 +770,7 @@
             "AWS",
             "DevOps"
         ],
-        "description": "Experienced QA Automation Lead and SDET based in Kyiv, Ukraine, focused on building robust test automation systems and optimizing CI/CD workflows.",
+        "description": "Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it.",
         "image": "https://goraved.github.io/assets/images/avatar.jpg",
         "address": {
             "@type": "PostalAddress",
