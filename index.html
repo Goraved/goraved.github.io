@@ -105,8 +105,8 @@
                 <div class="about__content">
                     <p class="about__text">
                         I've worked in IT since December 2015 and have led QA teams since 2020. I hire, onboard and
-                        mentor engineers, own test strategy and release quality gates, and stay in the code: the
-                        frameworks, device farm, test data tooling and reporting my teams use are mine.
+                        mentor engineers, own test strategy and release quality gates, and stay in the code: I
+                        designed the frameworks, device farm, test data tooling and reporting my teams use.
                     </p>
                     <p class="about__text">
                         Testing often gets blamed for slow releases. In my experience the cause is usually somewhere
@@ -117,19 +117,15 @@
                     <p class="about__text">
                         So I care less about my own part of the pipeline and more about how the whole team ships. Rules
                         live in code and checks, not in someone's head. Tools are built for manual QA, developers and
-                        product owners, not only for automation engineers. Decisions about a release should rest on
-                        quality data, not only on the deadline.
+                        product owners too. Decisions about a release should rest on quality data, not only on
+                        the deadline.
                     </p>
                     <p class="about__text">
-                        The most harmful thing I've seen up close is handing off key decisions (architecture, requirements, debugging, checks) without a hypothesis or an
-                        understanding of what's under the hood. It looks like speed and turns into debt.
-                    </p>
-                    <p class="about__text">
-                        I use AI coding agents every day and treat them like any other engineering tool: their output
-                        goes through the same rules, review and pre-commit checks as anyone's.
-                    </p>
-                    <p class="about__text">
-                        And if you find a bug in Diia, it's most likely the one I missed.
+                        The most harmful thing I've seen up close is handing key decisions (architecture,
+                        requirements, debugging, checks) to AI or automation without a hypothesis or an understanding of
+                        what's under the hood. It looks like speed and turns into debt. I use AI coding agents every day
+                        myself, and treat them like any other engineering tool: their output goes through the same
+                        rules, review and pre-commit checks as anyone's.
                     </p>
                     <div class="about__extra">
                         <div class="about__location">
@@ -234,12 +230,8 @@
                             team plans, reviews and decides on releases.</p>
                         <dl class="case__metrics">
                         <div class="case__metric">
-                            <dt>Regression at SQUAD</dt>
-                            <dd>3–4 wk → 1–2 days</dd>
-                        </div>
-                        <div class="case__metric">
-                            <dt>Manual QA → General QA</dt>
-                            <dd>3 in 8 months</dd>
+                            <dt>Manual QA → General QA, at SQUAD</dt>
+                            <dd>3 of 3 in 8 months</dd>
                         </div>
                         <div class="case__metric">
                             <dt>Engineers hired at Diia</dt>
@@ -255,7 +247,7 @@
                             ready depended on manual regression and the deadline.</p>
                         <h4 class="career-card__sub">Team</h4>
                         <p class="case__text">I hired 4 automation engineers and onboarded each one myself. I moved them
-                            onto shared solutions step by step, not by order: first the framework and its rules, then the
+                            onto shared solutions step by step: first the framework and its rules, then the
                             core library, mocks, device farm and reports. I gave one complete piece, the mock library, to a
                             new engineer to build, and stayed its author and reviewer.</p>
                         <details class="case__more">
@@ -274,10 +266,9 @@
                                 <li>a feature registry where a feature without a test fails the commit.</li>
                             </ul>
                             <p class="case__text">Code generation is one link in the chain. Review, debugging and maintenance
-                                stay the slow part, so I invested in the checks around the agents, not in generation
-                                speed. The result: a test management system with 164 features in about a month and a half.
-                                The point is not the speed but that agent-written code passes the same automated rules as
-                                code written by people.</p>
+                                stay the slow part, so I invested in the checks around the agents. The result: a test
+                                management system with 164 features in about a month and a half. More important than the
+                                speed: agent-written code passes the same automated rules as code written by people.</p>
                             <h4 class="career-card__sub">Docs for every role</h4>
                             <p class="case__text">An overview of mobile automation for everyone in development: what we test,
                                 how mocks, the farm and CI work, where responsibility ends. It says plainly that automation
@@ -285,7 +276,9 @@
                                 visual regression, security, load.</p>
                             <h4 class="career-card__sub">Manual QA → General QA</h4>
                             <p class="case__text">At SQUAD I ran an 8-month programme that moved three manual QA engineers to
-                                General QA. At Diia I designed a new one, and it has started.</p>
+                                General QA. All three finished on time; the success criterion had been two of three. In
+                                2023 two of them opened 38 and 21 pull requests with automated tests alongside manual work.
+                                At Diia I designed a new programme, and it has started.</p>
                             <ul class="career-card__highlights">
                                 <li><b>Goal:</b> an automated test in the Definition of Done, or a documented reason why it
                                     can't be automated, agreed by the QA Lead and PM.</li>
@@ -297,8 +290,8 @@
                                     are agreed with the QA Lead and PM.</li>
                             </ul>
                             <h4 class="career-card__sub">What I'd change with more influence</h4>
-                            <p class="case__text">The development process itself: release decisions based on quality data, not
-                                only on deadlines. Today the release goes out regardless, so I designed the infrastructure to
+                            <p class="case__text">The development process itself: release decisions based on quality data.
+                                Today the release goes out regardless, so I designed the infrastructure to
                                 work under those conditions: fast feedback, honest failure reports, rerun of failed tests only,
                                 and a quality gate that can be switched on once the process is ready for it.</p>
                         </details>
@@ -353,6 +346,110 @@
                         <p class="case__text">Most farm failures were physical: a cable, a USB hub, power. The farm moved
                             to a dedicated laptop with sleep turned off and a battery station, so a power cut doesn't stop
                             a run. It now runs nightly regression without anyone nearby.</p>
+                    </div>
+                </article>
+
+                <article class="case" id="squad">
+                    <aside class="case__meta">
+                        <p class="case__company">SQUAD</p>
+                        <p class="case__period">Nov 2022 – Oct 2024</p>
+                        <p class="case__role">Lead AQA / SDET · frontend automation, team of 6</p>
+                        <ul class="case__stack" aria-label="Stack"><li>Python</li><li>pytest</li><li>Selenium</li><li>OpenCV</li><li>Selenoid</li><li>AWS CDK</li><li>Grafana</li></ul>
+                    </aside>
+                    <div class="case__body">
+                        <h3 class="case__title">Testing what Selenium can't see, and tests as part of the deploy</h3>
+                        <p class="case__takeaway">I didn't rewrite the framework I inherited. I grew it in layers, and made sure the whole
+                            team could extend it.</p>
+                        <dl class="case__metrics">
+                        <div class="case__metric">
+                            <dt>Regression, main product (median per release)</dt>
+                            <dd>27 → 6 days</dd>
+                        </div>
+                        <div class="case__metric">
+                            <dt>Automated TestRail cases</dt>
+                            <dd>281 → 2,171</dd>
+                        </div>
+                        <div class="case__metric">
+                            <dt>Products where smoke tests gate the deploy</dt>
+                            <dd>4 of 6</dd>
+                        </div>
+                        <div class="case__metric">
+                            <dt>QA engineers writing automated tests</dt>
+                            <dd>3 → 6</dd>
+                        </div>
+                        </dl>
+                        <h4 class="career-card__sub">Context</h4>
+                        <p class="case__text">A data annotation platform for training computer-vision models: six web products
+                            (video annotation, task management, multi-sensor annotation, datasets, scene-change search,
+                            authentication). UI automation already existed for two products, about 440 test functions, in a
+                            monorepo shared with backend tests. Three of the six QA engineers were manual testers with no
+                            automation experience. Regression of the video tool took a median of 27 days per release. I owned
+                            the frontend direction; colleagues led backend automation.</p>
+                        <h4 class="career-card__sub">Result</h4>
+                        <p class="case__text">In 2023 the video tool shipped 8 releases instead of 5, with regression days per
+                            year down from 141 to 79 and executed test cases up from 2,345 to 12,949. By mid-2024 five products
+                            had 87–99% automation coverage, and the sixth had every case that can be automated. For four
+                            products, smoke tests gated each deploy from beta to gamma and the full suite ran after it.</p>
+                        <details class="case__more">
+                            <summary>How it was built, the team programme, what stayed unsolved</summary>
+                            <h4 class="career-card__sub">Testing what Selenium can't see</h4>
+                            <ul class="career-card__highlights">
+                                <li><b>Canvas.</b> Screenshot comparison with OpenCV. The comparison existed; I moved the
+                                    baselines to S3, shared the approach across products and put the diff image in the report.
+                                    Updating baselines in CI sits behind a flag marked <code>[RISK!]</code>, so they can't be
+                                    overwritten by accident.</li>
+                                <li><b>Two video players.</b> The lightweight 1 FPS player must show the same frames as the
+                                    transcoder player. A test grabs the canvas of each, compares them with SSIM and writes a
+                                    diff map and a PDF report.</li>
+                                <li><b>Markup playback, frame by frame.</b> Selenoid records the session while the test plays
+                                    a video with annotations at a fixed speed. A black frame marks the start, unique frames
+                                    are compared with a reference by SSIM, and the test fails under 90% accuracy. The report
+                                    shows the worst frame with its diff. Smoothness of markup stopped being judged by eye
+                                    during regression. The last two were the hardest technical work at SQUAD,
+                                    and both are mine.</li>
+                                <li><b>Analytics events</b> via the browser network log, and optionally in the analytics
+                                    database, which is slow and so switched by a CI flag.</li>
+                            </ul>
+                            <h4 class="career-card__sub">Decisions from data</h4>
+                            <ul class="career-card__highlights">
+                                <li>Every CI test result goes to PostgreSQL. Grafana shows flaky and slow tests, coverage by
+                                    product and which components each test touches.</li>
+                                <li>The smoke set that gates a deploy takes 1–3 key tests per suite, only those with a stable
+                                    pass rate in the history. A flaky test can't stop a deploy.</li>
+                            </ul>
+                            <h4 class="career-card__sub">Shared code first, then the move</h4>
+                            <p class="case__text">In October 2023 I moved shared code into two versioned libraries (frontend
+                                and backend) published to CodeArtifact, half a year before the migration. The shared core is
+                                not perfect architecture, but one setup for six products mattered more than flexibility. When
+                                the move came, splitting the monorepo into six repositories was mostly moving files.</p>
+                            <h4 class="career-card__sub">Infrastructure as code</h4>
+                            <p class="case__text">In spring 2024 the company moved from Bitbucket, Jenkins and Terraform to AWS
+                                CDK (TypeScript), and every team became responsible for its own infrastructure. I wrote the
+                                foundation of the QA account: the pipeline base stack, network, cross-account roles,
+                                CodeArtifact, ECR, Selenoid on EC2 and Device Farm Test Grid for Windows. A step in the shared
+                                pipeline library triggers a product's tests after its deploy. Backend colleagues reused the
+                                template for more than ten services.</p>
+                            <h4 class="career-card__sub">Manual QA → automation</h4>
+                            <ul class="career-card__highlights">
+                                <li>Eight modules for the three manual testers, from Python basics to design patterns. Each
+                                    module closed with a short exam and at least one real product case covered by an automated
+                                    test, so the training added coverage from the first month.</li>
+                                <li>Two experienced engineers mentored; I ran the assessments. In January–August 2024 the
+                                    three made 55, 25 and 20 pull requests to the test repositories.</li>
+                                <li>A weekly on-call role for nightly runs and pipeline failures, and a review guide for pull
+                                    requests.</li>
+                            </ul>
+                            <h4 class="career-card__sub">What stayed unsolved</h4>
+                            <ul class="career-card__highlights">
+                                <li><b>Flaky tests at that scale.</b> Metrics, reruns, a stable-only smoke set and on-call
+                                    contained them but didn't remove them.</li>
+                                <li><b>An inverted pyramid.</b> QA wrote many system-level tests because component tests ran
+                                    on deployed environments without mocks. The fix is component tests on the developers'
+                                    side, in isolation, and QA couldn't close that alone.</li>
+                                <li><b>No proxy to substitute requests and responses.</b> Some states were impossible or too
+                                    expensive to reproduce. At Diia, mocks became the base of test data from the first weeks.</li>
+                            </ul>
+                        </details>
                     </div>
                 </article>
             </div>
@@ -619,12 +716,12 @@
                         <div class="timeline__date">Nov 2022 – Oct 2024</div>
                         <h3 class="timeline__position">Lead AQA / SDET</h3>
                         <div class="timeline__company"><a href="https://squad.ua/" rel="noopener noreferrer" target="_blank">SQUAD</a></div>
-                        <p class="timeline__description">Web products for training computer-vision models. Led 6 QA
-                            engineers. Cut
-                            regression from 3–4 weeks to 1–2 days per release by replacing manual regression with
-                            automation. Two key products went from 40% to 95% coverage (~600 tests) and from 20% to 85%
-                            (~400 tests). Moved CI from Bitbucket + Jenkins to AWS CodeCommit, CodeBuild and
-                            CodePipeline on AWS CDK (TypeScript).</p>
+                        <p class="timeline__description">Data annotation platform for training computer-vision models: six web
+                            products. Led 6 QA engineers. Cut the median regression of the main product from 27 to 6 days
+                            per release while releases grew from 5 to 8 a year. Grew automated TestRail cases from 281 to
+                            2,171 across all six products. Built OpenCV/SSIM checks for video and canvas, test metrics in
+                            PostgreSQL and Grafana, and, on the move to AWS CDK (TypeScript), the foundation of the QA
+                            account: pipelines, Selenoid, Device Farm. See <a href="#squad">the case above</a>.</p>
                     </div>
                 </div>
                 <div class="timeline__item">
