@@ -8,9 +8,9 @@
     <meta content="https://goraved.github.io/assets/images/avatar.jpg" property="og:image">
     <meta content="Roman Pobotin" property="og:site_name">
     <meta content="website" property="og:type">
-    <meta content="Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it."
+    <meta content="Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it. Works with AI agents under strict engineering checks."
           property="og:description">
-    <meta content="Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it."
+    <meta content="Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it. Works with AI agents under strict engineering checks."
           name="description">
     <meta content="index, follow" name="robots">
     <meta content="QA Automation, SDET, Roman Pobotin, Test Automation, Python, Playwright, Appium, CI/CD, QA Lead, Software Testing"
@@ -18,7 +18,7 @@
     <meta content="Roman Pobotin" name="author">
     <meta content="summary" name="twitter:card"/>
     <meta content="Roman Pobotin | QA Automation Lead · SDET" name="twitter:title"/>
-    <meta content="Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it."
+    <meta content="Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it. Works with AI agents under strict engineering checks."
           name="twitter:description"/>
     <meta content="https://goraved.github.io/assets/images/avatar.jpg" name="twitter:image"/>
     <title>Roman Pobotin | QA Automation Lead · SDET</title>
@@ -80,7 +80,7 @@
             <div class="hero__right">
                 <p class="hero__label">QA Automation Lead · SDET</p>
                 <h1 class="hero__title">Roman Pobotin</h1>
-                <p class="hero__bio">I build test infrastructure, the team that uses it, and the process around both.</p>
+                <p class="hero__bio">I build test infrastructure, the team that uses it, and the process around both. AI agents work inside that process, under strict checks.</p>
                 <p class="hero__proof">In IT since 2015 · ≈15,900 automated tests at Diia · 8 engineers hired ·
                     3 manual QA moved to General QA</p>
                 <div class="hero__actions">
@@ -125,7 +125,7 @@
                         requirements, debugging, checks) to AI or automation without a hypothesis or an understanding of
                         what's under the hood. It looks like speed and turns into debt. I use AI coding agents every day
                         myself, and treat them like any other engineering tool: their output goes through the same
-                        rules, review and pre-commit checks as anyone's.
+                        rules, review and pre-commit checks as anyone's. <a href="#ai">How I set that up</a>.
                     </p>
                     <div class="about__extra">
                         <div class="about__location">
@@ -217,12 +217,139 @@
                     </div>
                 </article>
 
+                <article class="case" id="ai">
+                    <aside class="case__meta">
+                        <p class="case__company">Diia</p>
+                        <p class="case__period">Apr 2026 – present</p>
+                        <p class="case__role">Lead · hands-on</p>
+                        <ul class="case__stack" aria-label="Stack"><li>Claude Code</li><li>Codex</li><li>MCP</li><li>pre-commit</li><li>local embeddings</li></ul>
+                    </aside>
+                    <div class="case__body">
+                        <h3 class="case__title">AI agents as engineering infrastructure</h3>
+                        <p class="case__takeaway">Agent output becomes predictable when the environment around the agent is
+                            designed: rules, skills, review agents and hooks that don't forget.</p>
+                        <dl class="case__metrics">
+                        <div class="case__metric">
+                            <dt>Skills in the mobile framework</dt>
+                            <dd>18</dd>
+                        </div>
+                        <div class="case__metric">
+                            <dt>Pre-commit hooks, same for people and agents</dt>
+                            <dd>9</dd>
+                        </div>
+                        <div class="case__metric">
+                            <dt>Questions an agent answered from the mock docs alone</dt>
+                            <dd>39 of 40</dd>
+                        </div>
+                        <div class="case__metric">
+                            <dt>Farm control app, built with agents: 817 test cases</dt>
+                            <dd>3 weeks</dd>
+                        </div>
+                        </dl>
+                        <h4 class="career-card__sub">Approach</h4>
+                        <p class="case__text">Since April 2026 I work with Claude Code and Codex as part of the engineering
+                            process. The practice is often called harness and context engineering: I design, check and
+                            version the setup around the agent like code. A rule lives on several layers: project rules and approved templates, skills for
+                            typical tasks, read-only review agents, pre-commit hooks that block the commit, and a person who
+                            reviews and merges. Rules and skills are soft, an agent can skip them, so anything that can be
+                            written as a check is also enforced by a hook.</p>
+                        <h4 class="career-card__sub">What I don't claim</h4>
+                        <p class="case__text">I haven't measured a control project without agents, so I quote no "N times
+                            faster". Co-author tags exist on only some commits, so I don't publish a share of AI-written
+                            code either. I track outcomes: run times, test counts, the share of tests with code smells,
+                            answers from the docs.</p>
+                        <details class="case__more">
+                            <summary>Skills, docs as input, AI inside my tools, limits of autonomy, what it costs</summary>
+                            <h4 class="career-card__sub">One rule, several layers</h4>
+                            <p class="case__text">Take the ban on <code>sleep</code>. It sits in <code>CLAUDE.md</code> next to
+                                the allowed alternatives, in the testing skill as a blocker, in the review agents as a grep over
+                                the added lines, and in the debugging skill as a symptom-to-fix table. Review agents catch a
+                                violation cheaply in the diff. Hooks are hard: the commit doesn't pass. A mistake that can be
+                                written as a check isn't a topic for review. Review, by a person or an agent, is left for what
+                                a script can't judge: is the scenario right, are the assertions meaningful, is the alternative
+                                flow covered.</p>
+                            <h4 class="career-card__sub">Skills are procedures</h4>
+                            <ul class="career-card__highlights">
+                                <li><b>One skill, one link of the chain:</b> documentation index, test plan, device screen
+                                    dumps, page objects, mocks, API clients, tests, review, debugging, bug report.</li>
+                                <li><b>The description is a router.</b> It says what the skill does, when to use it and which
+                                    skill to use instead, because a vague description sends the agent to the wrong one.</li>
+                                <li><b>Stop conditions.</b> The flow-manager skill stops and asks if the status enum, the API
+                                    client or the existing fixture is missing. It also knows when it isn't needed: if
+                                    duplication ends at a state with no backend status, a helper function is enough.</li>
+                                <li><b>Scripts instead of model reasoning.</b> Scripts count assertions and loops, find tests
+                                    without marks and summarise XML dumps, so the agent reads a short output.</li>
+                                <li><b>Skills have CI.</b> A pre-commit check rejects unknown frontmatter keys (the platform
+                                    ignores them silently), descriptions that get truncated and broken links. One skills folder
+                                    serves both Claude Code and Codex through a symlink.</li>
+                            </ul>
+                            <h4 class="career-card__sub">Documentation as input, devices as ground truth</h4>
+                            <p class="case__text">For complex services the documentation is dozens of PDFs. A local index, with
+                                embeddings computed on the machine so internal text never leaves it, lets the agent search by
+                                meaning, by identifier and through a document graph. Two policies guide the test plan: the
+                                document is the source of expectations and the stand is the source of facts. A mismatch isn't
+                                tuned away. The test checks the document and is marked strict <code>xfail</code> with the
+                                reason. Contradictions become a list of questions for the backend team, each with a source,
+                                instead of a plausible-looking test. Screens aren't written from imagination either: a
+                                collector walks a real device, saves the XML of every state, and page objects are written from
+                                those dumps.</p>
+                            <h4 class="career-card__sub">AI inside the tools I build</h4>
+                            <ul class="career-card__highlights">
+                                <li><b>Test data from a prompt.</b> You describe the users and documents you need, and the
+                                    system plans and creates mocks, users and presets. Cheapest step first: a deterministic
+                                    parser, then saved recipes, and the LLM last. The plan is stored under an id and validated
+                                    again on apply. The model has no delete or update tools, an output guard blocks secrets,
+                                    tokens and personal data, and quality is measured on a golden set of recorded cases, in
+                                    effect an eval suite.</li>
+                                <li><b>A mock library written for LLMs.</b> 159 mocks, each with a request attribute and a
+                                    usage example, and all 1,404 spec fields described. To test the docs on a consumer, an agent
+                                    answered 40 questions from them alone and got 39 right. A mass docstring refactor over 158
+                                    files was checked by comparing the AST before and after.</li>
+                                <li><b>A debug prompt in the report service.</b> It builds a pack of facts for a coding agent:
+                                    the failure class, whether it is new, the test's history, the same failure elsewhere, the
+                                    commit range and the command to reproduce. Request and response bodies are masked, because
+                                    the text leaves the service.</li>
+                            </ul>
+                            <h4 class="career-card__sub">Plan and registry as a contract</h4>
+                            <p class="case__text">New tools start from a plan file with milestones, decisions and open questions
+                                before the first line of code. A slash command takes the next unfinished step, and progress is
+                                written to the file after each step, so an interrupted session resumes. Each phase ends with a
+                                gate: measurements go into a table before the next phase starts. A feature registry lists what
+                                each feature does, where it lives and which tests cover it, and a checker fails the commit if a
+                                symbol is missing or untested. The agent is also a critic: for the report service it produced a
+                                review of the product with 14 verified defects, and every claim was checked against data and
+                                code. On a local benchmark the failed-tests list went from 594 to 170 ms. Context is a budget
+                                too: a 292 KB plan is split into 30+ files with an index and a local search, so the agent
+                                reads only the section it needs.</p>
+                            <h4 class="career-card__sub">Limits of autonomy</h4>
+                            <ul class="career-card__highlights">
+                                <li>Review agents are read-only: they have no Edit or Write tool, so they can't change
+                                    files even if asked. Each runs in an isolated context, so it reviews with fresh eyes, on a
+                                    cheaper model, and reads grep output instead of the full diff.</li>
+                                <li>A person commits and pushes. A failed hook is fixed, never skipped.
+                                    <code>xfail</code> is allowed only with a filed bug.</li>
+                                <li>Permissions are an allow-list of specific commands, with the same deny rules in every
+                                    repository. Internal code, secrets and personal data don't go to external tools that
+                                    security policy hasn't approved.</li>
+                            </ul>
+                            <h4 class="career-card__sub">What it costs and what doesn't work</h4>
+                            <ul class="career-card__highlights">
+                                <li>The harness needs maintenance. A stale skill does harm: the agent follows a wrong
+                                    instruction with confidence.</li>
+                                <li>Generated code that wasn't run on a real iOS or Android device is only a hypothesis.</li>
+                                <li>An agent tends to fit a test to what the stand returns.</li>
+                                <li>More generated code means more review. The trap is trusting the speed.</li>
+                            </ul>
+                        </details>
+                    </div>
+                </article>
+
                 <article class="case">
                     <aside class="case__meta">
                         <p class="case__company">Diia · SQUAD</p>
                         <p class="case__period">2022 – present</p>
                         <p class="case__role">Lead · hiring, process, upskilling</p>
-                        <ul class="case__stack" aria-label="Stack"><li>Claude Code</li><li>Codex</li><li>pre-commit</li><li>review agents</li></ul>
+                        <ul class="case__stack" aria-label="Stack"><li>pre-commit</li><li>review guide</li><li>mentoring</li></ul>
                     </aside>
                     <div class="case__body">
                         <h3 class="case__title">Quality as a team process, not a separate stage</h3>
@@ -256,19 +383,10 @@
                             <p class="case__text">A setup skill for a new machine, a README per service, a review guide of
                                 about 1,000 lines, approved test templates. A new engineer doesn't ask "how do we do it here":
                                 the tools and checks answer. Every important rule sooner or later became a pre-commit check,
-                                a checker or a review agent, and that includes AI coding agents:</p>
-                            <ul class="career-card__highlights">
-                                <li>project rules in <code>CLAUDE.md</code> / <code>AGENTS.md</code>: no <code>sleep</code>,
-                                    locator priority, test steps in business language;</li>
-                                <li>custom skills that encode the framework's patterns;</li>
-                                <li>review agents that check a diff against the review guide and the framework's core
-                                    rules;</li>
-                                <li>a feature registry where a feature without a test fails the commit.</li>
-                            </ul>
-                            <p class="case__text">Code generation is one link in the chain. Review, debugging and maintenance
-                                stay the slow part, so I invested in the checks around the agents. The result: a test
-                                management system with 164 features in about a month and a half. More important than the
-                                speed: agent-written code passes the same automated rules as code written by people.</p>
+                                a checker or a review agent, and that includes AI coding agents, described in
+                                <a href="#ai">the case above</a>. A test management system with 164 features was built this way
+                                in about a month and a half. More important than the speed: agent-written code passes the same
+                                automated rules as code written by people.</p>
                             <h4 class="career-card__sub">Docs for every role</h4>
                             <p class="case__text">An overview of mobile automation for everyone in development: what we test,
                                 how mocks, the farm and CI work, where responsibility ends. It says plainly that automation
@@ -689,7 +807,7 @@
                 </div>
                 <div class="skills__row">
                     <dt>AI-assisted engineering</dt>
-                    <dd>Claude Code, Codex: project rules, custom skills, review agents, pre-commit-enforced standards</dd>
+                    <dd>Claude Code, Codex, MCP: project rules, custom skills, read-only review agents, pre-commit-enforced standards, local doc search, LLM features in test tooling (prompt-to-test-data, an LLM-readable mock catalog)</dd>
                 </div>
             </dl>
         </div>
@@ -954,9 +1072,10 @@
             "Playwright",
             "Appium",
             "AWS",
-            "DevOps"
+            "DevOps",
+            "AI-assisted engineering"
         ],
-        "description": "Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it.",
+        "description": "Roman Pobotin, QA Automation Lead and SDET in Kyiv. Builds test infrastructure for web, mobile and API, and the team and process around it. Works with AI agents under strict engineering checks.",
         "image": "https://goraved.github.io/assets/images/avatar.jpg",
         "address": {
             "@type": "PostalAddress",
@@ -985,7 +1104,7 @@
                 "url": "https://www.globallogic.com"
             }
         ],
-        "skills": "Python, pytest, Playwright, Appium, Selenium Grid, CI/CD, Kubernetes, AWS, test strategy, team leadership"
+        "skills": "Python, pytest, Playwright, Appium, Selenium Grid, CI/CD, Kubernetes, AWS, test strategy, team leadership, AI-assisted engineering"
     }
 </script>
 </body>
